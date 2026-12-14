@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T22:13:27.392Z",
+  "updatedAt": "2026-12-14T22:17:25.802Z",
   "survey": {
     "month": "2026-12",
     "startedAt": "2026-12-14T21:58:12.531Z",
@@ -473,26 +473,26 @@
       "title": "12 segredos para uma família feliz",
       "cat": "Revistas para o público",
       "image": "https://cms-imgp.jw-cdn.org/img/p/g/201807/T/pt/g_T_201807_lg.jpg",
-      "quantity": 540,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:30",
+      "quantity": 500,
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:14",
       "reorder": false,
       "note": "Na verdade é Despertai N.º 2 2018 (estava catalogado como Brochura).",
-      "prevQty": 600,
-      "countedBy": "Gianluca"
+      "prevQty": 540,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "wp19.2",
       "title": "Você perdeu a alegria de viver?",
       "cat": "Revistas para o público",
       "image": "https://cms-imgp.jw-cdn.org/img/p/wp/201905/T/pt/wp_T_201905_lg.jpg",
-      "quantity": 432,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:28",
+      "quantity": 396,
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:16",
       "reorder": false,
       "note": "",
-      "prevQty": 461,
-      "countedBy": "Gianluca"
+      "prevQty": 432,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "wp19.1",
@@ -500,64 +500,64 @@
       "cat": "Revistas para o público",
       "image": "https://cms-imgp.jw-cdn.org/img/p/wp/201901/T/pt/wp_T_201901_lg.jpg",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:32",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:16",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "g22.1",
       "title": "Um mundo em crise",
       "cat": "Revistas para o público",
       "image": "https://cms-imgp.jw-cdn.org/img/p/g/202207/T/pt/g_T_202207_lg.jpg",
-      "quantity": 154,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:14",
+      "quantity": 100,
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:16",
       "reorder": false,
       "note": "",
-      "prevQty": 172,
-      "countedBy": "Gianluca"
+      "prevQty": 154,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "wp24.1",
       "title": "Como saber o que é certo e errado",
       "cat": "Revistas para o público",
       "image": "https://cms-imgp.jw-cdn.org/img/p/wp/202407/T/pt/wp_T_202407_lg.jpg",
-      "quantity": 54,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:26",
+      "quantity": 50,
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:17",
       "reorder": false,
       "note": "",
-      "prevQty": 50,
-      "countedBy": "Gianluca"
+      "prevQty": 54,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "g21.3",
       "title": "Faz sentido acreditar num Criador?",
       "cat": "Revistas para o público",
       "image": "https://cms-imgp.jw-cdn.org/img/p/g/202111/T/pt/g_T_202111_lg.jpg",
-      "quantity": 149,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:11",
+      "quantity": 108,
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:15",
       "reorder": false,
       "note": "",
-      "prevQty": 36,
-      "countedBy": "Gianluca"
+      "prevQty": 149,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "wp18.3",
       "title": "Será que Deus se importa com você?",
       "cat": "Revistas para o público",
       "image": "https://cms-imgp.jw-cdn.org/img/p/wp/201809/T/pt/wp_T_201809_lg.jpg",
-      "quantity": 289,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:32",
+      "quantity": 250,
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:16",
       "reorder": false,
       "note": "",
-      "prevQty": 239,
-      "countedBy": "Gianluca"
+      "prevQty": 289,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "wp21.1",
@@ -565,12 +565,12 @@
       "cat": "Revistas para o público",
       "image": "",
       "quantity": 15,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:17",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:17",
       "reorder": false,
       "note": "",
-      "prevQty": 0,
-      "countedBy": "Gianluca"
+      "prevQty": 15,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "g20.1",
@@ -578,12 +578,12 @@
       "cat": "Revistas para o público",
       "image": "https://cms-imgp.jw-cdn.org/img/p/g/202003/T/pt/g_T_202003_lg.jpg",
       "quantity": 290,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:31",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:15",
       "reorder": false,
       "note": "",
-      "prevQty": 400,
-      "countedBy": "Gianluca"
+      "prevQty": 290,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "ld",
@@ -733,13 +733,13 @@
       "title": "5 dicas para lidar com as altas de preço",
       "cat": "Revistas para o público",
       "image": "https://cms-imgp.jw-cdn.org/img/p/g/202511/T/pt/g_T_202511_lg.jpg",
-      "quantity": 8,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:24",
+      "quantity": 2,
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:16",
       "reorder": false,
       "note": "Código ajustado para g25.1 pela lista do JW Hub — confira se é essa edição.",
-      "prevQty": 0,
-      "countedBy": "Gianluca"
+      "prevQty": 8,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "lf",
@@ -1084,13 +1084,13 @@
       "title": "Paz mundial apenas um sonho?",
       "cat": "Revistas para o público",
       "image": "",
-      "quantity": 374,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:25",
+      "quantity": 200,
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:17",
       "reorder": false,
       "note": "",
-      "prevQty": 410,
-      "countedBy": "Gianluca"
+      "prevQty": 374,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "t-jss",
@@ -1501,12 +1501,12 @@
       "cat": "Revistas para o público",
       "image": "",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:32",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:13",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "wp18.1",
@@ -1540,12 +1540,12 @@
       "cat": "Revistas para o público",
       "image": "",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:32",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:14",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "g19.1",
@@ -1553,12 +1553,12 @@
       "cat": "Revistas para o público",
       "image": "",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:32",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:14",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "g19.2",
@@ -1566,12 +1566,12 @@
       "cat": "Revistas para o público",
       "image": "",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:32",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:14",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "g19.3",
@@ -1592,12 +1592,12 @@
       "cat": "Revistas para o público",
       "image": "",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:32",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:16",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "wp20.1",
@@ -1605,12 +1605,12 @@
       "cat": "Revistas para o público",
       "image": "",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:32",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:16",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "g20.2",
@@ -1696,12 +1696,12 @@
       "cat": "Revistas para o público",
       "image": "",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:32",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:17",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "wp21.3",
@@ -1709,12 +1709,12 @@
       "cat": "Revistas para o público",
       "image": "",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:32",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:17",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "wp22.1",
@@ -1774,38 +1774,38 @@
       "cat": "Revistas para o público",
       "image": "",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:32",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:17",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
-      "quantity": 20,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:31",
+      "quantity": 0,
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:16",
       "code": "g26. 1-T",
       "title": "O que fazer se me sinto sozinho?",
       "cat": "Revistas para o público",
       "image": "https://cms-imgp.jw-cdn.org/img/p/g/202611/T/pt/g_T_202611_lg.jpg",
       "note": "Despertai",
       "reorder": true,
-      "prevQty": 99,
-      "countedBy": "Gianluca"
+      "prevQty": 20,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "quantity": 24,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:18",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:17",
       "code": "wp25.1-T",
       "title": "O fim das guerras como?",
       "cat": "Revistas para o público",
       "image": "",
       "note": "",
       "reorder": false,
-      "prevQty": 0,
-      "countedBy": "Gianluca"
+      "prevQty": 24,
+      "countedBy": "Gianluca Santos Rosa"
     }
   ]
 }
