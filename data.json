@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T22:12:13.198Z",
+  "updatedAt": "2026-12-14T22:12:40.502Z",
   "survey": {
     "month": "2026-12",
     "startedAt": "2026-12-14T21:58:12.531Z",
@@ -941,13 +941,13 @@
       "title": "Cartão de diretivas médicas avançadas",
       "cat": "Formulários e itens",
       "image": "",
-      "quantity": 30,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:20",
+      "quantity": 28,
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:12",
       "reorder": false,
       "note": "Código provisório — confirme o código oficial.",
       "prevQty": 30,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "tmp-cartao-diretivas-criancas",
@@ -955,12 +955,12 @@
       "cat": "Formulários e itens",
       "image": "",
       "quantity": 5,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:20",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:12",
       "reorder": false,
       "note": "Código provisório — confirme o código oficial.",
       "prevQty": 5,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "tmp-veja-boa-terra",
@@ -1123,26 +1123,26 @@
       "title": "Cartão de visita para curso bíblico",
       "cat": "Formulários e itens",
       "image": "",
-      "quantity": 500,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:00",
+      "quantity": 480,
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:12",
       "reorder": false,
       "note": "",
-      "prevQty": 1000,
-      "countedBy": "Gianluca"
+      "prevQty": 500,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "jwcd4",
       "title": "Cartão de visita para jw.org",
       "cat": "Formulários e itens",
       "image": "",
-      "quantity": 530,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 20:59",
+      "quantity": 500,
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:12",
       "reorder": false,
       "note": "",
-      "prevQty": 1000,
-      "countedBy": "Gianluca"
+      "prevQty": 530,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "ia",
@@ -1345,12 +1345,12 @@
       "cat": "Formulários e itens",
       "image": "",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:20",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:12",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "jwcd10",
@@ -1358,12 +1358,12 @@
       "cat": "Formulários e itens",
       "image": "",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:20",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:12",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "S-4",
@@ -1371,12 +1371,12 @@
       "cat": "Formulários e itens",
       "image": "",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:20",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:12",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "inv",
