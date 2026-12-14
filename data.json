@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T22:01:57.312Z",
+  "updatedAt": "2026-12-14T22:02:04.720Z",
   "survey": {
     "month": "2026-12",
     "startedAt": "2026-12-14T21:58:12.531Z",
@@ -448,12 +448,12 @@
       "cat": "Bíblias",
       "image": "https://cms-imgp.jw-cdn.org/img/p/nwt/T/pt/nwt_T_lg.jpg",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:18",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:02",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "lffi",
@@ -1059,12 +1059,12 @@
       "cat": "Bíblias",
       "image": "https://cms-imgp.jw-cdn.org/img/p/nwt/T/pt/nwt_T_md.jpg",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:18",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:02",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "nwtpkt",
@@ -1072,12 +1072,12 @@
       "cat": "Bíblias",
       "image": "https://cms-imgp.jw-cdn.org/img/p/nwt/T/pt/nwt_T_md.jpg",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:18",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:02",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "wp26.1",
