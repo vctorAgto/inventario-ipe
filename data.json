@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T22:12:40.502Z",
+  "updatedAt": "2026-12-14T22:13:27.392Z",
   "survey": {
     "month": "2026-12",
     "startedAt": "2026-12-14T21:58:12.531Z",
@@ -604,12 +604,12 @@
       "cat": "Folhetos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/t-sfr/T/pt/t-sfr_T_lg.jpg",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:29",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:13",
       "reorder": true,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "t-fam",
@@ -629,26 +629,26 @@
       "title": "Deus aprova todas as religiões?",
       "cat": "Folhetos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/t-rlg/T/pt/t-rlg_T_lg.jpg",
-      "quantity": 80,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:22",
+      "quantity": 0,
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:13",
       "reorder": true,
       "note": "",
-      "prevQty": 250,
-      "countedBy": "Gianluca"
+      "prevQty": 80,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "t-god",
       "title": "Quem é o verdadeiro Deus?",
       "cat": "Folhetos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/t-god/T/pt/t-god_T_lg.jpg",
-      "quantity": 102,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:22",
+      "quantity": 0,
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:13",
       "reorder": true,
       "note": "",
-      "prevQty": 221,
-      "countedBy": "Gianluca"
+      "prevQty": 102,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "t-ftr",
@@ -669,12 +669,12 @@
       "cat": "Folhetos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/t-kng/T/pt/t-kng_T_lg.jpg",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:29",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:13",
       "reorder": true,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "t-pry",
@@ -682,12 +682,12 @@
       "cat": "Folhetos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/t-pry/T/pt/t-pry_T_lg.jpg",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:29",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:13",
       "reorder": true,
       "note": "",
-      "prevQty": 70,
-      "countedBy": "Gianluca"
+      "prevQty": 0,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "wcg",
@@ -1097,13 +1097,13 @@
       "title": "Os conselhos de jesus funcionam hoje?",
       "cat": "Folhetos",
       "image": "",
-      "quantity": 105,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:22",
+      "quantity": 0,
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:13",
       "reorder": true,
       "note": "",
-      "prevQty": 400,
-      "countedBy": "Gianluca"
+      "prevQty": 105,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "t-dth",
@@ -1383,13 +1383,13 @@
       "title": "Convite para Reuniões Cristãs",
       "cat": "Folhetos",
       "image": "",
-      "quantity": 584,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:28",
+      "quantity": 500,
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:12",
       "reorder": false,
       "note": "",
-      "prevQty": 0,
-      "countedBy": "Gianluca"
+      "prevQty": 584,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "T-30",
@@ -1397,12 +1397,12 @@
       "cat": "Folhetos",
       "image": "",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:29",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:13",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "T-31",
@@ -1410,12 +1410,12 @@
       "cat": "Folhetos",
       "image": "",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:29",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:13",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "T-32",
@@ -1423,12 +1423,12 @@
       "cat": "Folhetos",
       "image": "",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:29",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:13",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "T-33",
@@ -1436,12 +1436,12 @@
       "cat": "Folhetos",
       "image": "",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:29",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:13",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "T-34",
