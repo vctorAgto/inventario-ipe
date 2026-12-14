@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T22:17:25.802Z",
+  "updatedAt": "2026-12-14T22:17:46.339Z",
   "survey": {
     "month": "2026-12",
     "startedAt": "2026-12-14T21:58:12.531Z",
@@ -1150,12 +1150,12 @@
       "cat": "Livros",
       "image": "https://cms-imgp.jw-cdn.org/img/p/ia/T/pt/ia_T_lg.jpg",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:24",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:17",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "lr",
@@ -1163,12 +1163,12 @@
       "cat": "Livros",
       "image": "https://cms-imgp.jw-cdn.org/img/p/lr/T/pt/lr_T_lg.jpg",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:24",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:17",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "rr",
@@ -1202,12 +1202,12 @@
       "cat": "Livros",
       "image": "https://cms-imgp.jw-cdn.org/img/p/yp1/T/pt/yp1_T_lg.jpg",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:24",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:17",
       "reorder": true,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "yp2",
@@ -1215,12 +1215,12 @@
       "cat": "Livros",
       "image": "https://cms-imgp.jw-cdn.org/img/p/yp2/T/pt/yp2_T_lg.jpg",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:24",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:17",
       "reorder": true,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "ay",
