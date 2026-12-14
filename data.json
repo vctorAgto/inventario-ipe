@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-13T00:32:59.765Z",
+  "updatedAt": "2026-12-14T22:01:57.312Z",
   "survey": {
-    "month": "2026-11",
-    "startedAt": "2026-11-12T23:58:08.733Z",
-    "closedAt": "2026-11-13T00:32:59.710Z",
-    "closedBy": "Gianluca"
+    "month": "2026-12",
+    "startedAt": "2026-12-14T21:58:12.531Z",
+    "closedAt": null,
+    "closedBy": null
   },
   "history": {
     "2026-08": {
