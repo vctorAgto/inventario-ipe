@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T22:04:43.282Z",
+  "updatedAt": "2026-12-14T22:12:13.198Z",
   "survey": {
     "month": "2026-12",
     "startedAt": "2026-12-14T21:58:12.531Z",
@@ -460,13 +460,13 @@
       "title": "Seja feliz para sempre! (brochura)",
       "cat": "Brochuras e livretos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/lff/T/pt/lff_T_lg.jpg",
-      "quantity": 867,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:19",
+      "quantity": 829,
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:09",
       "reorder": false,
       "note": "",
-      "prevQty": 906,
-      "countedBy": "Gianluca"
+      "prevQty": 867,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "g18.2",
@@ -590,13 +590,13 @@
       "title": "Escute a Deus",
       "cat": "Brochuras e livretos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/ld/T/pt/ld_T_lg.jpg",
-      "quantity": 214,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:19",
+      "quantity": 180,
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:10",
       "reorder": false,
       "note": "",
-      "prevQty": 200,
-      "countedBy": "Gianluca"
+      "prevQty": 214,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "t-sfr",
@@ -721,12 +721,12 @@
       "cat": "Brochuras e livretos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/lmd/T/pt/lmd_T_lg.jpg",
       "quantity": 9,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:20",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:11",
       "reorder": false,
       "note": "",
       "prevQty": 9,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "g25.1",
@@ -747,12 +747,12 @@
       "cat": "Brochuras e livretos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/lf/T/pt/lf_T_lg.jpg",
       "quantity": 20,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:20",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:09",
       "reorder": false,
       "note": "",
       "prevQty": 20,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "lfb",
@@ -968,12 +968,12 @@
       "cat": "Brochuras e livretos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/gl/univ/pt/gl_univ_lg.jpg",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:20",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:11",
       "reorder": false,
       "note": "Código provisório — confirme o código oficial.",
-      "prevQty": 10,
-      "countedBy": "Gianluca"
+      "prevQty": 0,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "wfg",
@@ -981,12 +981,12 @@
       "cat": "Brochuras e livretos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/wfg/T/pt/wfg_T_lg.jpg",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:20",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:12",
       "reorder": false,
       "note": "",
-      "prevQty": 63,
-      "countedBy": "Gianluca"
+      "prevQty": 0,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "th",
@@ -994,25 +994,25 @@
       "cat": "Brochuras e livretos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/th/T/pt/th_T_lg.jpg",
       "quantity": 9,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:20",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:11",
       "reorder": false,
       "note": "",
       "prevQty": 9,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "rj",
       "title": "Volte para Jeová",
       "cat": "Brochuras e livretos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/rj/T/pt/rj_T_lg.jpg",
-      "quantity": 6,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:20",
+      "quantity": 2,
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:11",
       "reorder": false,
       "note": "",
       "prevQty": 6,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "sp",
@@ -1020,12 +1020,12 @@
       "cat": "Brochuras e livretos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/sp/T/pt/sp_T_lg.jpg",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:20",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:11",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "la",
@@ -1033,25 +1033,25 @@
       "cat": "Brochuras e livretos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/la/T/pt/la_T_lg.jpg",
       "quantity": 3,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:20",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:04",
       "reorder": false,
       "note": "",
       "prevQty": 3,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "rk",
       "title": "Verdadeira fé",
       "cat": "Brochuras e livretos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/rk/T/pt/rk_T_lg.jpg",
-      "quantity": 2,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:20",
+      "quantity": 3,
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:11",
       "reorder": false,
       "note": "",
       "prevQty": 2,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "nwtls",
@@ -1228,12 +1228,12 @@
       "cat": "Brochuras e livretos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/ay/T/pt/ay_T_lg.jpg",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:20",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:04",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "hf",
@@ -1241,12 +1241,12 @@
       "cat": "Brochuras e livretos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/hf/T/pt/hf_T_lg.jpg",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:20",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:04",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "hl",
@@ -1254,12 +1254,12 @@
       "cat": "Brochuras e livretos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/hl/T/pt/hl_T_lg.jpg",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:20",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:04",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "lc",
@@ -1267,25 +1267,25 @@
       "cat": "Brochuras e livretos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/lc/T/pt/lc_T_lg.jpg",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:20",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:04",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "ll",
       "title": "Escute e Viva",
       "cat": "Brochuras e livretos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/ll/T/pt/ll_T_lg.jpg",
-      "quantity": 240,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:19",
+      "quantity": 234,
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:11",
       "reorder": false,
       "note": "",
-      "prevQty": 138,
-      "countedBy": "Gianluca"
+      "prevQty": 240,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "mb",
@@ -1293,12 +1293,12 @@
       "cat": "Brochuras e livretos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/mb/T/pt/mb_T_lg.jpg",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:20",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:11",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "pc",
@@ -1306,12 +1306,12 @@
       "cat": "Brochuras e livretos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/pc/T/pt/pc_T_lg.jpg",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:20",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:11",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "ph",
@@ -1319,12 +1319,12 @@
       "cat": "Brochuras e livretos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/ph/T/pt/ph_T_lg.jpg",
       "quantity": 0,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:20",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:11",
       "reorder": false,
       "note": "",
       "prevQty": 0,
-      "countedBy": "Gianluca"
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "ypq",
@@ -1332,12 +1332,12 @@
       "cat": "Brochuras e livretos",
       "image": "https://cms-imgp.jw-cdn.org/img/p/ypq/T/pt/ypq_T_lg.jpg",
       "quantity": 2,
-      "countedMonth": "2026-11",
-      "lastChecked": "12/11/2026, 21:23",
+      "countedMonth": "2026-12",
+      "lastChecked": "14/12/2026, 19:12",
       "reorder": false,
       "note": "",
-      "prevQty": 0,
-      "countedBy": "Gianluca"
+      "prevQty": 2,
+      "countedBy": "Gianluca Santos Rosa"
     },
     {
       "code": "jwcd1",
